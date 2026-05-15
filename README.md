@@ -17,7 +17,7 @@ A DankMaterialShell plugin that provides an easy interface to mirror niri displa
 ### Using DMS CLI
 
 ```bash
-dms plugins install displayMirror
+hype plugins install displayMirror
 ```
 
 ### Using DMS Settings
